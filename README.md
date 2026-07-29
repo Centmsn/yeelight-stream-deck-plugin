@@ -1,11 +1,13 @@
 # Yeelight Stream Deck Plugin
 
-Control a [Yeelight Screen Light Bar Pro](https://www.yeelight.com/) directly from a Stream Deck+, using Yeelight's local LAN API (no cloud, no third-party bridge).
+Control a [Yeelight Screen Light Bar Pro](https://en.yeelight.com/product/led-screen-light-bar-pro/) directly from a Stream Deck+, using Yeelight's local LAN API (no cloud, no third-party bridge).
 
 ## Features
 
 - **Main Light (dial)** — press to toggle power, rotate to adjust brightness. The dial's LCD screen shows the current brightness (or `OFF`) at all times, including changes made outside the plugin (e.g. from the Yeelight app).
+- **Main Light On / Main Light Off (key/touch)** — deterministic on/off keys for the main light, independent of current state. Useful in Multi-Actions or scenes where a toggle's outcome would be unpredictable.
 - **Background Light (key/touch)** — toggles the ambient background light, with the key title reflecting on/off state.
+- **Background Light On / Background Light Off (key/touch)** — deterministic on/off keys for the background light, same rationale as the main light's on/off keys.
 - **Linked power** — optional setting to make the main dial's power toggle turn the background light on/off together with the main light, in lockstep.
 - Raw TCP control over Yeelight's LAN API (port 55443) — no heavy SDK dependency, auto-reconnects if the light goes offline, and never crashes the Stream Deck app if the light is unreachable.
 
@@ -19,6 +21,7 @@ Control a [Yeelight Screen Light Bar Pro](https://www.yeelight.com/) directly fr
   4. Toggle **LAN Control** on.
 
   Without this, the plugin's local TCP commands will be silently blocked by the light.
+
 - [Node.js](https://nodejs.org/) 24+ and the [Elgato Stream Deck CLI](https://www.npmjs.com/package/@elgato/cli) (`npm install -g @elgato/cli`).
 
 ## Installation (from source)

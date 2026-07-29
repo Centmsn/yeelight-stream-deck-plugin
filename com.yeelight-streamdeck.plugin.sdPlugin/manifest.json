@@ -47,6 +47,44 @@
       }
     },
     {
+      "Name": "Main Light On",
+      "UUID": "com.yeelight-streamdeck.plugin.main-light-on",
+      "Tooltip": "Turn the main Yeelight light on.",
+      "Icon": "imgs/actions/main-light-on/icon",
+      "Controllers": ["Keypad", "Encoder"],
+      "States": [
+        {
+          "Image": "imgs/actions/main-light-on/key",
+          "Title": "On"
+        }
+      ],
+      "Encoder": {
+        "Icon": "imgs/actions/main-light-on/icon",
+        "TriggerDescription": {
+          "Touch": "Turn main light on"
+        }
+      }
+    },
+    {
+      "Name": "Main Light Off",
+      "UUID": "com.yeelight-streamdeck.plugin.main-light-off",
+      "Tooltip": "Turn the main Yeelight light off.",
+      "Icon": "imgs/actions/main-light-off/icon",
+      "Controllers": ["Keypad", "Encoder"],
+      "States": [
+        {
+          "Image": "imgs/actions/main-light-off/key",
+          "Title": "Off"
+        }
+      ],
+      "Encoder": {
+        "Icon": "imgs/actions/main-light-off/icon",
+        "TriggerDescription": {
+          "Touch": "Turn main light off"
+        }
+      }
+    },
+    {
       "Name": "Background Light",
       "UUID": "com.yeelight-streamdeck.plugin.background-light",
       "Tooltip": "Toggle the background ambient light on the Yeelight light bar.",
@@ -62,6 +100,44 @@
         "Icon": "imgs/actions/background-light/icon",
         "TriggerDescription": {
           "Touch": "Toggle background light"
+        }
+      }
+    },
+    {
+      "Name": "Background Light On",
+      "UUID": "com.yeelight-streamdeck.plugin.background-light-on",
+      "Tooltip": "Turn the background ambient light on.",
+      "Icon": "imgs/actions/background-light-on/icon",
+      "Controllers": ["Keypad", "Encoder"],
+      "States": [
+        {
+          "Image": "imgs/actions/background-light-on/key",
+          "Title": "On"
+        }
+      ],
+      "Encoder": {
+        "Icon": "imgs/actions/background-light-on/icon",
+        "TriggerDescription": {
+          "Touch": "Turn background light on"
+        }
+      }
+    },
+    {
+      "Name": "Background Light Off",
+      "UUID": "com.yeelight-streamdeck.plugin.background-light-off",
+      "Tooltip": "Turn the background ambient light off.",
+      "Icon": "imgs/actions/background-light-off/icon",
+      "Controllers": ["Keypad", "Encoder"],
+      "States": [
+        {
+          "Image": "imgs/actions/background-light-off/key",
+          "Title": "Off"
+        }
+      ],
+      "Encoder": {
+        "Icon": "imgs/actions/background-light-off/icon",
+        "TriggerDescription": {
+          "Touch": "Turn background light off"
         }
       }
     }

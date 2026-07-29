@@ -2,6 +2,7 @@ import streamDeck from '@elgato/streamdeck';
 
 import YeelightClient from './yeelight-client.js';
 import { MainLightAction } from './actions/main-light-action.js';
+import { LightPowerAction } from './actions/light-power-action.js';
 import { BackgroundLightAction } from './actions/background-light-action.js';
 
 // Last line of defense: action handlers already catch their own errors, but a
@@ -33,7 +34,31 @@ function applySettings(settings) {
 }
 
 streamDeck.actions.registerAction(new MainLightAction(yeelight, pluginSettings));
+streamDeck.actions.registerAction(
+  new LightPowerAction('com.yeelight-streamdeck.plugin.main-light-on', yeelight, pluginSettings, 'on', 'main')
+);
+streamDeck.actions.registerAction(
+  new LightPowerAction('com.yeelight-streamdeck.plugin.main-light-off', yeelight, pluginSettings, 'off', 'main')
+);
 streamDeck.actions.registerAction(new BackgroundLightAction(yeelight));
+streamDeck.actions.registerAction(
+  new LightPowerAction(
+    'com.yeelight-streamdeck.plugin.background-light-on',
+    yeelight,
+    pluginSettings,
+    'on',
+    'background'
+  )
+);
+streamDeck.actions.registerAction(
+  new LightPowerAction(
+    'com.yeelight-streamdeck.plugin.background-light-off',
+    yeelight,
+    pluginSettings,
+    'off',
+    'background'
+  )
+);
 
 streamDeck.settings.onDidReceiveGlobalSettings((ev) => {
   applySettings(ev.settings);
