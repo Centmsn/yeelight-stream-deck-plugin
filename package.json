@@ -1,0 +1,34 @@
+{
+  "name": "yeelight-stream-deck-plugin",
+  "version": "0.1.0",
+  "description": "Stream Deck plugin to control a Yeelight Screen Light Bar Pro over the LAN API",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "author": "Wojciech Rygorowicz",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wojciechrygorowicz/yeelight-stream-deck-plugin.git"
+  },
+  "homepage": "https://github.com/wojciechrygorowicz/yeelight-stream-deck-plugin#readme",
+  "bugs": {
+    "url": "https://github.com/wojciechrygorowicz/yeelight-stream-deck-plugin/issues"
+  },
+  "keywords": [
+    "stream-deck",
+    "elgato",
+    "yeelight",
+    "smart-home",
+    "plugin"
+  ],
+  "main": "com.yeelight-streamdeck.plugin.sdPlugin/plugin.js",
+  "scripts": {
+    "start": "node com.yeelight-streamdeck.plugin.sdPlugin/plugin.js"
+  },
+  "dependencies": {
+    "@elgato/streamdeck": "^2.1.0"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

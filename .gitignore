@@ -1,0 +1,10 @@
+node_modules/
+com.yeelight-streamdeck.plugin.sdPlugin/logs/
+logs/
+*.streamDeckPlugin
+.DS_Store
+Thumbs.db
+
+# Internal AI-agent build docs, kept locally but not published
+CLAUDE.md
+IMPLEMENTATION_PLAN.md

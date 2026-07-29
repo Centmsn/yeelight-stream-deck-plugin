@@ -1,0 +1,69 @@
+{
+  "Name": "Yeelight Control",
+  "Description": "Control a Yeelight Screen Light Bar Pro from a Stream Deck+",
+  "Author": "Wojciech Rygorowicz",
+  "Version": "0.1.0.0",
+  "Icon": "imgs/plugin/category-icon",
+  "SDKVersion": 2,
+  "CodePath": "plugin.js",
+  "Nodejs": {
+    "Version": "24"
+  },
+  "PropertyInspectorPath": "ui/inspector.html",
+  "Software": {
+    "MinimumVersion": "7.1"
+  },
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    },
+    {
+      "Platform": "mac",
+      "MinimumVersion": "10.15"
+    }
+  ],
+  "Category": "Yeelight Control",
+  "CategoryIcon": "imgs/plugin/category-icon",
+  "Actions": [
+    {
+      "Name": "Main Light",
+      "UUID": "com.yeelight-streamdeck.plugin.main-light",
+      "Tooltip": "Press the dial to toggle power, rotate it to adjust brightness on the main Yeelight light.",
+      "Icon": "imgs/actions/main-light/icon",
+      "Controllers": ["Encoder"],
+      "States": [
+        {
+          "Image": "imgs/actions/main-light/key"
+        }
+      ],
+      "Encoder": {
+        "Icon": "imgs/actions/main-light/icon",
+        "layout": "$B1",
+        "TriggerDescription": {
+          "Rotate": "Adjust brightness",
+          "Push": "Toggle power"
+        }
+      }
+    },
+    {
+      "Name": "Background Light",
+      "UUID": "com.yeelight-streamdeck.plugin.background-light",
+      "Tooltip": "Toggle the background ambient light on the Yeelight light bar.",
+      "Icon": "imgs/actions/background-light/icon",
+      "Controllers": ["Keypad", "Encoder"],
+      "States": [
+        {
+          "Image": "imgs/actions/background-light/key",
+          "TitleAlignment": "bottom"
+        }
+      ],
+      "Encoder": {
+        "Icon": "imgs/actions/background-light/icon",
+        "TriggerDescription": {
+          "Touch": "Toggle background light"
+        }
+      }
+    }
+  ]
+}
